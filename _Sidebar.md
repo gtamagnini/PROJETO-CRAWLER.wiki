@@ -8,7 +8,7 @@
 ***
    📑 Diagrama de Sequência 
 
-+ [📑Sequência UC_01 - Cadastrar Aluno](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_01 - Cadastrar Aluno]
 
 ***
    📎 Diagrama de Estado
