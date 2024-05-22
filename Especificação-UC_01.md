@@ -15,15 +15,17 @@
 ***
 ## <strong>Fluxo Alternativo</strong>
 
-FS001 
+#### FS001 
 * O URL inicial não contém URLs indexados.
 * O crawler interrompe a busca.
 
-FS003 - O crawler não encontra URLs válidos.
-FS003 - O crawler interrompe a busca.
+#### FS003 
+* O crawler não encontra URLs válidos.
+* O crawler interrompe a busca.
 
-FS004 - O crawler chega a uma página sem mais URLs indexados.
-FS004 - O crawler salva o URL da página atual e interrompe a busca.
+#### FS004 
+* O crawler chega a uma página sem mais URLs indexados.
+* O crawler salva o URL da página atual e interrompe a busca.
 ***
 ## <strong>Fluxo de Exceção </strong>
 Não há fluxo de exceção 
