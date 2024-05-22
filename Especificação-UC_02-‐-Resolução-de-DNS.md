@@ -7,15 +7,16 @@
 | Pós-Condições | Retorna o endereço IP e o nome do host de uma URL  |
 ***
 ## <strong>Fluxo Principal</strong>
-*  Aluno insere as credenciais 
-*  Sistema autoriza login 
-***
+
+* O resolvedor de DNS recebe uma URL.
+* O resolvedor identifica e associa o nome do domínio ao seu endereço IP.
+
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo.
-***
-## <strong>Fluxo de Exceção </strong>
 
 ## <strong>Fluxo de Exceção </strong>
+#### FS001
+Nã há domínio no endereço de IP 
 
 ***
 
