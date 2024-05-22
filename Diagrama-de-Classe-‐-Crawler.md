@@ -1,1 +1,1 @@
-Inserir imagem
+![DiagramaDeClasse](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/DiagramadeClasse.drawio.png)
