@@ -1,4 +1,4 @@
-|  | UC_05 - Exração de Links |
+|  | UC_05 - Extração de Links |
 | --- | --- |
 | Atores | Internet |
 | Prioridade | Essencial |
