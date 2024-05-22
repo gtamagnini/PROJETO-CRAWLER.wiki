@@ -8,7 +8,7 @@
 + [💻 Especificação UC_04 |Armazena URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_04-%E2%80%90-Armazena-URLs)
 + [💻 Especificação UC_05 |Extração de Links](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_05-%E2%80%90-Extra%C3%A7%C3%A3o-de-Links)
 + [💻 Especificação UC_06 |Filtração de Links](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_06-%E2%80%90-Filtra%C3%A7%C3%A3o-de-Links)
-+ [💻 Especificação UC_07 |Listas de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_03-%E2%80%90-Listas-de-URLs)
++ [💻 Especificação UC_07 |Listas de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_07-%E2%80%90-Listas-de-URLs)
 ***
 + [🧮 Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
