@@ -3,7 +3,7 @@
 + [💾 Diagrama de Caso de Uso](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Caso-de-Uso)
 ***
 + [💻 Especificação UC_01 |Salvar URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_01)
-+ [💻 Especificação UC_02 | ]()
++ [💻 Especificação UC_02 |Resolução de DNS](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_02-%E2%80%90-Resolu%C3%A7%C3%A3o-de-DNS)
 + [💻 Especificação UC_03 | ]()
 + [💻 Especificação UC_04 | ]()
 ***
