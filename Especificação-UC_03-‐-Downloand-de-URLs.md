@@ -14,10 +14,8 @@
 * Não existe conteúdo a ser baixado
 
 ## <strong>Fluxo de Exceção </strong>
-
-
-***
-
+****FS001
+* Erro na rede no momento da baixa do conteúdo
 
 
 
