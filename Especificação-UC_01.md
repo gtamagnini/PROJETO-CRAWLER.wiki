@@ -1,10 +1,10 @@
 |  | UC_01 - Salvar URL |
 | --- | --- |
 | Atores | Usuário |
-| Função | Cadastrar aluno no Sistema da Biblioteca. |
+| Função | Permite salvar um "URL inicial", possibilitando que o Crawler salve outros URLs de forma recursiva na lista de URLs. |
 | Prioridade | Essencial |
-| Pré-Condições | O aluno deve estar matriculado na FEI |
-| Pós-Condições | Aluno cadastrado com sucesso |
+| Pré-Condições | Uma página WEB válida deve ser selecionada |
+| Pós-Condições | O link para o URL inicial é salvo, e o crawler busca e salva URLs relacionados |
 ***
 ## <strong>Fluxo Principal</strong>
 *  Aluno solicita cadastro 
