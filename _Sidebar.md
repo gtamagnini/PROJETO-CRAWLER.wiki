@@ -14,10 +14,16 @@
 ***
    📑 Diagrama de Sequência 
 
-+ [📑Sequência UC_01 - Cadastrar Aluno]
-
++ [📑Sequência UC_01 - Salvar URL](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_02 - Resolução de DNS](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_03 - Downloand de URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_04 - Armazena URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_05 - Extração de Links](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_06 - Filtração de Links](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_07 - Listas de URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 ***
    📎 Diagrama de Estado
+
 + [📎Diagrama de Estado - Usuário](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--Usu%C3%A1rio)
 + [📎Diagrama de Estado - URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--URL)
 + [📎Diagrama de Estado - Armazenamento](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--Armazenamento)
