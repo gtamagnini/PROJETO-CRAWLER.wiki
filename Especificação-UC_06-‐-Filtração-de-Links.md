@@ -1,23 +1,14 @@
 |  | UC_06 - Filtração de Links |
 | --- | --- |
-| Atores | Internet |
+| Atores | Robôs templates |
 | Prioridade | Essencial |
-| Função | Resolvedor de DNS associa um nome de host ao seu endereço IP. |
-| Pré-Condições | Possui uma URL válida para analisar |
-| Pós-Condições | Retorna o endereço IP e o nome do host de uma URL  |
+| Função | Seleciona os links desejados |
+| Pré-Condições | Links coletados pelo extrator de URL |
+| Pós-Condições | Lista de URLs filtradas |
 ***
 ## <strong>Fluxo Principal</strong>
-
-
-
-## <strong>Fluxo Alternativo</strong>
-
-
-## <strong>Fluxo de Exceção </strong>
-
-
-***
-
+* Links duplicados ou desnecessários são filtrados
+* Links selecionados são salvos em uma nova lista
 
 
 
