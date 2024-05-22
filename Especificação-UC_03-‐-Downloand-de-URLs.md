@@ -14,8 +14,10 @@
 * Não existe conteúdo a ser baixado
 
 ## <strong>Fluxo de Exceção </strong>
-****FS001
+#### FS001
 * Erro na rede no momento da baixa do conteúdo
+#### FS002
+* Armazenamento cheio
 
 
 
