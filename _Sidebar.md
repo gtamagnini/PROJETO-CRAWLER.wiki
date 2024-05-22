@@ -1,4 +1,4 @@
-###  [📖WEB CRAWLER](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/WEB-CRAWLER) 
+###  [🖥️ WEB CRAWLER](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/WEB-CRAWLER) 
 ***
 + [💾 Diagrama de Caso de Uso](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Caso-de-Uso)
 ***
