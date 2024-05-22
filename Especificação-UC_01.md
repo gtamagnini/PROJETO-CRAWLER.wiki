@@ -14,7 +14,6 @@
 * O crawler continua a busca dentro dos URLs indexados no site para encontrar URLs válidos.
 ***
 ## <strong>Fluxo Alternativo</strong>
-Não há fluxo alternativo
 
 FS001 - O URL inicial não contém URLs indexados.
 FS001 - O crawler interrompe a busca.
