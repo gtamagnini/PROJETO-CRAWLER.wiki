@@ -16,7 +16,7 @@ Não há fluxo alternativo.
 
 ## <strong>Fluxo de Exceção </strong>
 #### FS001
-* Nã há domínio no endereço de IP 
+* Não há domínio no endereço de IP 
 
 ***
 
