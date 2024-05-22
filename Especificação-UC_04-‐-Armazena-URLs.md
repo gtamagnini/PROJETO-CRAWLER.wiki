@@ -2,21 +2,25 @@
 | --- | --- |
 | Atores | Internet |
 | Prioridade | Essencial |
-| Função | Resolvedor de DNS associa um nome de host ao seu endereço IP. |
-| Pré-Condições | Possui uma URL válida para analisar |
-| Pós-Condições | Retorna o endereço IP e o nome do host de uma URL  |
+| Função | Verifica se o  conteúdo já foi baixado |
+| Pré-Condições | Possui dados da URL |
+| Pós-Condições | Dados serão armazenados |
 ***
 ## <strong>Fluxo Principal</strong>
-
-
+* O módulo de deduplicação verifica se o conteúdo já foi processado.
+* Se o conteúdo for único, é armazenado no banco de dados.
 
 ## <strong>Fluxo Alternativo</strong>
-
+####FS001
+* Identificado dados duplicados
+* Dados eliminados
 
 ## <strong>Fluxo de Exceção </strong>
+####FS002
+* Armazenamento cheio, necessário expandir a capacidade de armazenamento 
 
 
-***
+
 
 
 
