@@ -7,8 +7,8 @@
 | Pós-Condições | Lista de URLs filtradas |
 ***
 ## <strong>Fluxo Principal</strong>
-* Links duplicados ou desnecessários são filtrados
-* Links selecionados são salvos em uma nova lista
+* Links duplicados ou desnecessários são filtrados (excluir links de Wikipedia)
+* Links selecionados são salvos em uma nova lista (apenas .html, .jpg)
 
 
 
