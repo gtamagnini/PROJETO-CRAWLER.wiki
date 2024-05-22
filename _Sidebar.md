@@ -6,6 +6,7 @@
 + [💻 Especificação UC_02 |Resolução de DNS](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_02-%E2%80%90-Resolu%C3%A7%C3%A3o-de-DNS)
 + [💻 Especificação UC_03 |Listas de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_03-%E2%80%90-Listas-de-URLs)
 + [💻 Especificação UC_04 |Armazena URLs]()
++ [💻 Especificação UC_04 |Extração de Links]()
 ***
 + [🧮 Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
