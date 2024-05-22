@@ -12,7 +12,7 @@
 * O crawler procura novos URLs dentro do URL inicial.
 * O crawler armazena os URLs válidos encontrados.
 * O crawler continua a busca dentro dos URLs indexados no site para encontrar URLs válidos.
-***
+
 ## <strong>Fluxo Alternativo</strong>
 
 #### FS001 
@@ -26,7 +26,7 @@
 #### FS004 
 * O crawler chega a uma página sem mais URLs indexados.
 * O crawler salva o URL da página atual e interrompe a busca.
-***
+
 ## <strong>Fluxo de Exceção </strong>
 Não há fluxo de exceção 
 
