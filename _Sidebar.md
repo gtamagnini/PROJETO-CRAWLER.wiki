@@ -1,10 +1,13 @@
 ###  [📖WEB CRAWLER](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/WEB-CRAWLER) 
 ***
-+ [💾Diagrama de Caso de Uso](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Caso-de-Uso)
++ [💾 Diagrama de Caso de Uso](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Caso-de-Uso)
 ***
 + [💻 Especificação UC_01 |Salvar URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_01)
++ [💻 Especificação UC_02 | ]()
++ [💻 Especificação UC_03 | ]()
++ [💻 Especificação UC_04 | ]()
 ***
-+ [🧮Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
++ [🧮 Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
 ***
    📑 Diagrama de Sequência 
 
