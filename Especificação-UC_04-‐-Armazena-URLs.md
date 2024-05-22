@@ -11,12 +11,12 @@
 * Se o conteúdo for único, é armazenado no banco de dados.
 
 ## <strong>Fluxo Alternativo</strong>
-####FS001
+###FS001
 * Identificado dados duplicados
 * Dados eliminados
 
 ## <strong>Fluxo de Exceção </strong>
-####FS002
+###FS002
 * Armazenamento cheio, necessário expandir a capacidade de armazenamento 
 
 
