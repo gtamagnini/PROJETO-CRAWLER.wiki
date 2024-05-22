@@ -17,7 +17,7 @@
 + [📑Sequência UC_01 - Salvar URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Salvar-URL)
 + [📑Sequência UC_02 - Resolução de DNS](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Sequ%C3%AAncia-UC_02-%E2%80%90-Resolu%C3%A7%C3%A3o-de-DNS)
 + [📑Sequência UC_03 - Downloand de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Sequ%C3%AAncia-UC_03-%E2%80%90-Downloand-de-URLs)
-+ [📑Sequência UC_04 - Armazena URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_04 - Armazena URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Sequ%C3%AAncia-UC_04-%E2%80%90-Armazena-URLs)
 + [📑Sequência UC_05 - Extração de Links](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 + [📑Sequência UC_06 - Filtração de Links](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 + [📑Sequência UC_07 - Listas de URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
