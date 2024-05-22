@@ -15,6 +15,15 @@
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
+
+O URL inicial não contém URLs indexados.
+2.2 O crawler interrompe a busca.
+
+3.1 O crawler não encontra URLs válidos.
+3.2 O crawler interrompe a busca.
+
+4.1 O crawler chega a uma página sem mais URLs indexados.
+4.2 O crawler salva o URL da página atual e interrompe a busca.
 ***
 ## <strong>Fluxo de Exceção </strong>
 Não há fluxo de exceção 
