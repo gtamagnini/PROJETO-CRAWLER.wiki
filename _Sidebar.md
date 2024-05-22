@@ -10,7 +10,7 @@
 + [💻 Especificação UC_06 |Filtração de Links](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_06-%E2%80%90-Filtra%C3%A7%C3%A3o-de-Links)
 + [💻 Especificação UC_07 |Listas de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_07-%E2%80%90-Listas-de-URLs)
 ***
-+ [🧮 Diagrama de Classes ](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Diagrama-de-Classes)
++ [🧮 Diagrama de Classes ](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Classe-%E2%80%90-Crawler)
 ***
    📑 Diagrama de Sequência 
 
