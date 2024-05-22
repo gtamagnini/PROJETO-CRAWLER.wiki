@@ -14,7 +14,7 @@
 ***
    📑 Diagrama de Sequência 
 
-+ [📑Sequência UC_01 - Salvar URL](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
++ [📑Sequência UC_01 - Salvar URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Salvar-URL)
 + [📑Sequência UC_02 - Resolução de DNS](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 + [📑Sequência UC_03 - Downloand de URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
 + [📑Sequência UC_04 - Armazena URLs](https://github.com/gtamagnini/Biblioteca-FEI/wiki/Sequ%C3%AAncia-UC_01-%E2%80%90-Cadastrar-Aluno)
