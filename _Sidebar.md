@@ -4,7 +4,7 @@
 ***
 + [💻 Especificação UC_01 |Salvar URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_01)
 + [💻 Especificação UC_02 |Resolução de DNS](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_02-%E2%80%90-Resolu%C3%A7%C3%A3o-de-DNS)
-+ [💻 Especificação UC_03 |Downloand de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_03-%E2%80%90-Downloand-de-URLs)
++ [💻 Especificação UC_03 |Download de URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_03-%E2%80%90-Downloand-de-URLs)
 + [💻 Especificação UC_04 |Armazena URLs](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_04-%E2%80%90-Armazena-URLs)
 + [💻 Especificação UC_05 |Extração de Links](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_05-%E2%80%90-Extra%C3%A7%C3%A3o-de-Links)
 + [💻 Especificação UC_06 |Filtração de Links](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Especifica%C3%A7%C3%A3o-UC_06-%E2%80%90-Filtra%C3%A7%C3%A3o-de-Links)
