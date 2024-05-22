@@ -7,9 +7,11 @@
 | Pós-Condições  | O link para o URL inicial é salvo, e o crawler busca e salva URLs relacionados |
 ***
 ## <strong>Fluxo Principal</strong>
-*  Aluno solicita cadastro 
-*  Aluno digita o RA
-*  Funcionário verifica matrícula
+
+* O usuário armazena o URL inicial.
+* O crawler procura novos URLs dentro do URL inicial.
+* O crawler armazena os URLs válidos encontrados.
+* O crawler continua a busca dentro dos URLs indexados no site para encontrar URLs válidos.
 ***
 ## <strong>Fluxo Alternativo</strong>
 Não há fluxo alternativo
