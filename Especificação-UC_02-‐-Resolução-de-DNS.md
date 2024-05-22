@@ -12,10 +12,11 @@
 * O resolvedor identifica e associa o nome do domínio ao seu endereço IP.
 
 ## <strong>Fluxo Alternativo</strong>
-Não há fluxo alternativo.
+#### FS001
+* Sistema de DNS não resolve um URL, o crawler marca o URL como "não resolvido" e procede com o próximo URL da lista
 
 ## <strong>Fluxo de Exceção </strong>
-#### FS001
+#### FS002
 * Não há domínio no endereço de IP 
 
 ***
