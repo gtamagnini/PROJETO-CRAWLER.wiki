@@ -2,16 +2,16 @@
 | --- | --- |
 | Atores | Internet |
 | Prioridade | Essencial |
-| Função | Resolvedor de DNS associa um nome de host ao seu endereço IP. |
-| Pré-Condições | Possui uma URL válida para analisar |
-| Pós-Condições | Retorna o endereço IP e o nome do host de uma URL  |
+| Função | Baixa o conteúdo da página web |
+| Pré-Condições | Possui um endereço de IP válido da URL providenciado da resolução de DNS |
+| Pós-Condições | Conteúdo baixado com sucesso  |
 ***
 ## <strong>Fluxo Principal</strong>
-
-
+* Baixa o conteúdo da página web usando o endereço IP fornecido
+* Conteúdo é armazenado em cache para processamento rápido
 
 ## <strong>Fluxo Alternativo</strong>
-
+* Não existe conteúdo a ser baixado
 
 ## <strong>Fluxo de Exceção </strong>
 
