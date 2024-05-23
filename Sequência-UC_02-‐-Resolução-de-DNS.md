@@ -1,1 +1,1 @@
-Inserir imagem
+![UC_02](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/UC02.jpeg)
