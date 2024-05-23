@@ -1,1 +1,1 @@
-Inserir imagem
+![](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/Diagrama%20de%20Estado%20-%20DNS.png)
