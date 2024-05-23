@@ -1,1 +1,1 @@
-Inserir Imagem
+![Administrador](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/Administrador.jpeg)
