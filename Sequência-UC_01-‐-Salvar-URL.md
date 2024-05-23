@@ -1,1 +1,1 @@
-Inserir imagem
+![](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/DiagramaDeSequenciaUC_01.drawio.pngq)
