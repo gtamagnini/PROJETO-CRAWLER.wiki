@@ -1,1 +1,1 @@
-![](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/DiagramaDeSequenciaUC_01.drawio.pngq)
+![Sequencia UC_01](https://github.com/gtamagnini/PROJETO-CRAWLER/blob/main/Image/DiagramaDeSequenciaUC_01.drawio.png)
