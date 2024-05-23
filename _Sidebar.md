@@ -26,7 +26,7 @@
 
 + [📎Diagrama de Estado - Usuário](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--Usu%C3%A1rio)
 + [📎Diagrama de Estado - URL](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--URL)
-+ [📎Diagrama de Estado - Armazenamento](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--Armazenamento)
++ [📎Diagrama de Estado - Administrador](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--Administrador)
 + [📎Diagrama de Estado - DNS](https://github.com/gtamagnini/PROJETO-CRAWLER/wiki/Diagrama-de-Estado-%E2%80%90--DNS)
 
 ***
